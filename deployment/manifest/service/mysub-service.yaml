@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysub
+  namespace: dg0311-lifesub-ns
+spec:
+  selector:
+    app: mysub
+  ports:
+  - port: 80
+    targetPort: 8082
+  type: ClusterIP
